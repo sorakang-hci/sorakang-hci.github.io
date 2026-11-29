@@ -1682,6 +1682,8 @@
   .dev-grid .proj-tile:nth-child(1)::before { background-image: url("assets/projects/Generative Design for AR/04dac9a9-4067-4a68-89e8-fc4de5c660dc_rw_1920.png"); }
   .dev-grid .proj-tile:nth-child(2)::before { background-image: url("assets/projects/Robo Advisor for Crypto/maxresdefault.jpg"); }
   .dev-grid .proj-tile:nth-child(3)::before { background-image: url("assets/projects/iCareU/7d95bea7-f4b4-4f4e-8a9e-3e7d44be0309.jpeg"); }
+  .dev-grid.wip-grid .proj-tile:nth-child(1)::before { background-image: url("assets/projects/Meokpuri/composition.jpg"); }
+  .dev-grid.wip-grid .proj-tile:nth-child(2)::before { background-image: none; }
 
   .proj-modal-content {
     border-radius: 8px;
@@ -3936,6 +3938,24 @@
       </div>
 
       <div class="proj-sub">
+        <span class="proj-sub-label">Performance &amp; Robotics · In Progress</span>
+        <div class="dev-grid wip-grid">
+          <button class="proj-tile" onclick="openProject('meokpuri')">
+            <span class="pt-year">2026</span>
+            <h3 class="pt-title">Meokpuri (먹풀이)</h3>
+            <span class="pt-brief">Robot · ink · Korean dance</span>
+            <span class="pt-arrow">Details</span>
+          </button>
+          <button class="proj-tile" onclick="openProject('kathak')">
+            <span class="pt-year">2026</span>
+            <h3 class="pt-title">Kathak × Generative AI</h3>
+            <span class="pt-brief">Generative AI · live dance performance</span>
+            <span class="pt-arrow">Details</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="proj-sub">
         <span class="proj-sub-label">Interactive Art &amp; Media</span>
         <div class="art-grid">
           <button class="proj-tile" onclick="openProject('lpm')">
@@ -4015,6 +4035,8 @@
 
     <script>
       var projectData = {
+        meokpuri: { num:"Performance · 01", year:"2026", title:"Meokpuri (먹풀이)", role:"In preparation · with Huichan Seo", images:["assets/projects/Meokpuri/robot.jpg","assets/projects/Meokpuri/composition.jpg","assets/projects/Meokpuri/maejeum.jpg","assets/projects/Meokpuri/pureum.jpg","assets/projects/Meokpuri/hwidollim.jpg"], featuredImageIndices:[1], concept:"Meokpuri records Korean dance movements on hanji with a robot’s arms and ink. In salpuri-chum and talchum, dancers draw lines in the air with a long cloth and with hansam sleeves. In this piece a dual-arm robot wearing a Hahoe mask swings ink-soaked hemp cloth, and the movement stays on the paper as marks. The method follows Jackson Pollock’s action painting, in which the movement of the whole body becomes the painting, and uses Korean materials. The tightening and releasing breath of Korean dance is divided into three movements, and each is designed to leave a different mark. Maejeum (맺음): the arm sweeps up slowly and wide, leaving a long line along one curve with small drops. Pureum (풂): a pause, then a sharp strike down and forward, leaving drops that burst in a fan from one point. Hwidollim (휘돌림): a large circle at shoulder height, leaving a ring of drops with an empty center. In preparation for the Arts and Robotics program at ICRA 2027 (Seoul). Images are concept visualizations.", tags:["Robotics","Performance","Korean Dance"], stack:"Dual-arm robot, hemp cloth, ink, hanji, Hahoe mask" },
+        kathak: { num:"Performance · 02", year:"2026", title:"Kathak × Generative AI", role:"AI Researcher · with Yong Suk Yoo and Sujin Kim", images:[], concept:"A live performance in progress, supported by the AI×Arts Incubator Fund of the College of Fine Arts, Carnegie Mellon University. A Kathak dancer’s micro-narratives are linked by a generative-AI system to motifs from folk narrative, drawn from the Thompson Motif-Index and a corpus of Korean oral literature, and returned to the stage as material for the performance. I design and deploy the system that reads the dancer’s narratives, retrieves and composes motif links, and drives the performance in real time.", tags:["Generative AI","Dance","Performance"], stack:"Python, retrieval over the Thompson Motif-Index and a Korean oral-literature corpus, OSC" },
         lpm: { num:"Interactive · 01", year:"2018", title:"Le Petit Monde", role:"Team Lead · Tech Lead", images:["assets/projects/Le Petit Monde/29ba6063-545e-4c34-86d3-54295dd125b1_rw_1920.jpeg","assets/projects/Le Petit Monde/25dae47f-bb71-446b-b1cf-4383e753556a_rw_1920.jpeg","assets/projects/Le Petit Monde/267c3b29-9445-4c98-b87b-4537f8e94225_rw_1920.jpeg","assets/projects/Le Petit Monde/33950595-dab3-4e7d-a4a5-aacefa545c8f_rw_1920.jpeg","assets/projects/Le Petit Monde/974e55fe-aa02-4ed2-9558-b15a69128c81_rw_1920.jpg","assets/projects/Le Petit Monde/Screen_Shot_2022-12-06_at_11.15.30_PM.png","assets/projects/Le Petit Monde/ezgif.com-gif-maker_(5).gif","assets/projects/Le Petit Monde/image102.png","assets/projects/Le Petit Monde/98e0964c-8296-42bc-9202-b830bc5c3929_rw_1920.png","assets/projects/Le Petit Monde/c5aabd00-55e9-40e4-a66a-2b077a629b21_rw_3840.jpeg","assets/projects/Le Petit Monde/image117.png","assets/projects/Le Petit Monde/image95.jpg","assets/projects/Le Petit Monde/image147.jpg","assets/projects/Le Petit Monde/image80.png"], featuredImageIndices:[2,6,1,9], concept:"An interactive arts and projection mapping project that reimagines Antoine de Saint-Exupéry's The Little Prince as media art. The work invites adult visitors to step, just for a while, back into the way children see — to wander through a small world where ordinary objects refuse to stay ordinary. The space is built around tactile, proximity-based interactions. A hat-shaped object, when approached, slowly transforms into a boa constrictor swallowing an elephant. A small brick-like box, when touched, reveals itself as the house where the sheep lives. Around these objects, characters from the story appear as projected presences, each carrying the strange logic of adulthood that the Little Prince could never quite understand. The piece holds a quiet question for everyone who walks through it: what type of adult have we become?", tags:["Interactive Arts","Projection Mapping","Media Arts"], stack:"Arduino, vvvv, MadMapper, Processing", video:"https://youtu.be/ydnXU_t_VqE?si=ZjascsgWKXckaqBq" },
         vacant: { num:"Interactive · 02", year:"2020", title:"空家 (Vacant Apartment)", role:"Tech Lead", images:["assets/projects/空家(Vacant Apartment)/0d4ce198-72ab-4653-9700-26ffe14deb9f_rw_1920.jpeg","assets/projects/空家(Vacant Apartment)/2ad63113-8713-464c-a674-7156df60a26c_rw_3840.jpg","assets/projects/空家(Vacant Apartment)/2de60d61-21de-4b0a-827b-836ae989f142_rw_1920.jpg","assets/projects/空家(Vacant Apartment)/34c9da2f-5bef-4b26-a434-b5e2aa1f25c9_rw_3840.jpg","assets/projects/空家(Vacant Apartment)/50db5370-9bbd-44d3-bd95-72e2eb664909_rw_1920.jpg","assets/projects/空家(Vacant Apartment)/5296b570-7649-42ba-8bc4-fe3fef35e717_rw_3840.jpg","assets/projects/空家(Vacant Apartment)/ezgif.com-gif-maker_(4).gif"], featuredImageIndices:[0,1,2], concept:"An interactive digital diary for Korea's 90s kids. The project is a series of 8 interactive digital diaries trained on Geurim Ilgijang — the illustrated daily journals kept by Korean children in the 1990s, where each page paired a child's drawing with a short handwritten entry about the day. The diary takes physical form as a large model book onto which the pages are projection-mapped. Beside it sits an old TV that plays a short video for each page. Visitors flip through the book page by page, and each turn reveals a small fragment of a vanished decade: the rhythms of school, weather, family, small joys, small embarrassments. The work treats personal memory and collective memory as the same material — a generation's interior life held inside a single shared object.", tags:["Interactive Arts","Natural Language Processing","Human-Computer Interaction"], stack:"Unity Engine, Machine Learning, Projection Mapping", video:"https://youtu.be/yoE3JSAexdk?si=J9-txo-1BCo1MMQ2" },
         blink: { num:"Interactive · 03", year:"2021", title:"Don’t Blink", role:"Art-Technologist", images:["assets/projects/Don’t blink/111a5ecd-8584-4a75-b0bf-c45d7b6989dc_rw_1920.jpg","assets/projects/Don’t blink/65c9e452-eae2-49ef-a70f-dbe980177fa6_rw_1920.png","assets/projects/Don’t blink/6cf8b206-2021-4765-bd6b-22617bf75c6c_rw_1200.png","assets/projects/Don’t blink/d27a9c4b-2417-4eca-bc81-22272402acde_rw_1920.png","assets/projects/Don’t blink/ezgif.com-gif-maker_(4).gif","assets/projects/Don’t blink/maxresdefault.webp"], featuredImageIndices:[0,1,2], concept:"An interactive projection mapping installation inspired by the observer effect in quantum mechanics. The work extends this idea into a speculative proposition: what if our world, like a well-optimized game engine, only renders itself at the moment we look? In Don’t Blink, AI-generated human faces are projection-mapped onto a face-shaped statue. A webcam continuously tracks the audience’s eyes; the moment a viewer blinks or closes their eyes, OpenCV detects it and deforms the projected face. The viewer’s act of seeing becomes the work’s act of becoming. To look away — even for a fraction of a second — is to change what was there.", tags:["Speculative Design","Interactive Arts","Data Visualization","Media Arts"], stack:"OpenCV, TouchDesigner, MadMapper, webcam" },
@@ -4057,6 +4079,7 @@
           }
           videoEl.style.display = 'block';
         } else {
+          videoEl.innerHTML = '';
           videoEl.style.display = 'none';
         }
 
